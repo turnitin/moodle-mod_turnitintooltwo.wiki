@@ -1,4 +1,4 @@
-Please be aware that the **develop branch should not be considered production ready**. Although it contains the latest fixes and features it may contain bugs. It should be avoided in favour of the master branch which is the latest available branch that has been through the QA process. Please make any pull requests you would like to make to the develop branch.
+Please be aware that **the develop branch should not be considered production ready**. Although it contains the latest fixes and features it may contain bugs. It should be avoided in favour of the master branch which is the latest available branch that has been through the QA process. Please make any pull requests you would like to make to the develop branch.
 
 To see what has changed in recent versions of Moodle Direct V2, see the CHANGELOG.
 
